@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dorcas Formation - Informatique en ligne</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="title">
+       <h1>Dorcas Formation</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#formation">Formations</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- --- Section Accueil --- -->
+<section class="container" id="accueil">
+    <h2>Bienvenue</h2>
+    <p>Notre plateforme propose des formations de qualité pour apprendre les bases de l'informatique et du développement web.</p>
+</section>
+
+<!-- --- Section Formations --- -->
+<section class="container" id="formation">
+    <h2>Nos Formations</h2>
+
+    <div class="formation">
+        <div class="card">
+            <img src="image/html-css.jpg" alt="HTML & CSS">
+            <h3>HTML & CSS</h3>
+            <p>Créez des sites web modernes et attractifs.</p>
+            <a href="#" class="btn" onclick="inscrire('HTML & CSS')">S'inscrire</a>
+        </div>
+
+        <div class="card">
+            <img src="image/js.jpg" alt="JavaScript">
+            <h3>JavaScript</h3>
+            <p>Rendez vos pages interactives et dynamiques.</p>
+            <a href="#" class="btn" onclick="inscrire('JavaScript')">S'inscrire</a>
+        </div>
+
+        <div class="card">
+            <img src="image/python.jpg" alt="Python">
+            <h3>Python</h3>
+            <p>Apprenez un langage puissant pour l’IA et le web.</p>
+            <a href="#" class="btn" onclick="inscrire('Python')">S'inscrire</a>
+        </div>
+    </div>
+</section>
+
+<!-- --- Section Étudiants --- -->
+<section class="container" id="etudiants">
+    <h2>Nos Étudiants</h2>
+
+    <div class="students">
+        <div class="student">
+            <img src="image/UEVJ6951.JPG" alt="Étudiant 1">
+            <p>Jean Dupont</p>
+        </div>
+
+        <div class="student">
+            <img src="image/WCNY5201.JPG" alt="Étudiant 2">
+            <p>Marie Claire</p>
+        </div>
+
+        <div class="student">
+            <img src="image/QTPV4261.JPG" alt="Étudiant 3">
+            <p>Ali Ahmed</p>
+        </div>
+    </div>
+</section>
+
+<!-- --- Section À propos --- -->
+<section class="container" id="apropos">
+    <h2>À propos</h2>
+    <p>Notre mission est de rendre l'apprentissage de l'informatique accessible à tous.
+       Nos cours sont simples, pratiques et disponibles en ligne 24h/24.</p>
+</section>
+
+<!-- --- Section Contact --- -->
+<section class="container contact" id="contact">
+    <h2>Contact</h2>
+
+    <div class="contact-item">
+        <i class="fa-regular fa-envelope-open contact-icon"></i>
+        <a href="angedorcas69@gmail.com">angedorcas69@gmail.com</a>
+    </div>
+
+    <div class="contact-item">
+        <i class="fa-brands fa-whatsapp contact-icon whatsapp"></i>
+       <a href="https://wa.me/689667378" target="_blank">689 667 378</a>
+    </div>
+</section>
+
+
+<!-- --- Réalisations --- -->
+<nav class="realisation">
+    <h2>Voir mes réalisations</h2>
+    <p><a href="ma formation.html">Formation</a></p>
+    <p><a href="pfolio.html">Portfolio</a></p>
+</nav>
+
+<!-- --- Footer --- -->
+<footer>
+    <p>&copy; 2025 Dorcas Formation - Tous droits réservés</p>
+</footer>
+
+<!-- --- Script JS --- -->
+<script>
+function inscrire(cours) {
+    alert("Vous êtes inscrit(e) à la formation : " + cours);
+}
+</script>
+
+</body>
+</html>
